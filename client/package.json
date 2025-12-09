@@ -14,5 +14,8 @@
   },
   "overrides": {
     "vite": "npm:rolldown-vite@7.2.5"
+  },
+  "dependencies": {
+    "@arcgis/map-components": "^4.34.9"
   }
 }
